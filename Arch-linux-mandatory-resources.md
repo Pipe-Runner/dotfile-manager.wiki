@@ -1,0 +1,1 @@
+1. [Dual boot with windows](https://wiki.archlinux.org/index.php/Dual_boot_with_Windows#UEFI_systems)
