@@ -58,7 +58,14 @@ The following partitions will be required:
 `cfdisk` 
 
 ## Step 6 - Format each partition
-If the EFI partition was created by windows, then it should not be formatted again. If it was created by us, then it must be formatted to the **ExFAT **file system.  
+If the EFI partition was created by windows, then it should not be formatted again. If it was created by us, then it must be formatted to the **ExFAT **file system.    
 `mkfs.fat -F32 /dev/sdax`  
-The rest of the partitions need to be formatted to **ext4 ** file system. 
+  
+The rest of the partitions need to be formatted to **ext4 ** file system.  
 `mkfs.fat -F32 /dev/sdax`  
+  
+For swap space:  
+`mkswap /dev/sdax`  
+`swapon /dev/sdax`  
+
+## Step 7 - Mounting the filesystem
