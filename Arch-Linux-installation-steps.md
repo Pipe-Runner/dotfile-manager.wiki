@@ -38,13 +38,27 @@ The system will recognize storage devices and assign them as **block device**. T
 Block devices names will start with **sda/sde** if they are being handled by **kernel's SCSI driver subsystem**. Else they will have **nvme** in their name if they are attached to the NVM Express slot.  
 
 To list the devices use:  
-`fdisk -l`
+`fdisk -l`  
+or  
+`lsblk`  
   
 The following partitions will be required:
-### BIOS with MBR
+### BIOS with MBR (Not used in Windows anymore)
 * /mnt (mount point) == /dev/sdx1 (partition) == Linux (/) (partition type)
 * [SWAP] == /dev/sdx2 == Linux Swap == >512MB
-### UEFI with GPT
+### UEFI with GPT **(recommended)**
 * /mnt/boot or /mnt/efi == /dev/sdx1 == EFI system partion == 260-512MB
 * /mnt == /dev/sdx2 == Linux (/) 
 * [SWAP] == /dev/sdx2 == Linux Swap == >512MB
+
+**Note:** As I am going to dual boot with windows (Windows being installed first), an additional EFI partion is not required as windows will have already created one. I will just have to **mount** this partition when the linux installation asks me to. Also it is important to keep in mind that we need to use whatever windows is using for installation, ie. UEFI on GPT (partition table) partitioned disk. 
+
+**Note:** On a fresh install where EFI partition has not been created already, allot **500MBs** to it, and the rest to root. Add swap if needed.
+  
+`cfdisk` 
+
+## Step 6 - Format each partition
+If the EFI partition was created by windows, then it should not be formatted again. If it was created by us, then it must be formatted to the **ExFAT **file system.  
+`mkfs.fat -F32 /dev/sdax`  
+The rest of the partitions need to be formatted to **ext4 ** file system. 
+`mkfs.fat -F32 /dev/sdax`  
