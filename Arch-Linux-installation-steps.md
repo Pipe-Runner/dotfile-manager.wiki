@@ -1,3 +1,5 @@
+# Pre-installation 
+
 After booting from the live USB, we will be presented with a virtual zsh console as the **root** user.
 
 ## Step 1 - Set keyboard layout (optional)
