@@ -120,7 +120,7 @@ Make necessary changes to the etc/hosts to reflect these changes:
   
 **127.0.0.1	localhost**    
 **::1		localhost**  
-**127.0.1.1	<myhostname>.localdomain	<myhostname>**  
+**127.0.1.1	myhostname.localdomain	myhostname**  
   
 ## Step 4 - Initialize file system for RAM
 This step is optional as pacstrap runs this step by default while installing the linux kernel.  
