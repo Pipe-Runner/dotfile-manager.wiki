@@ -69,3 +69,58 @@ For swap space:
 `swapon /dev/sdax`  
 
 ## Step 7 - Mounting the filesystem
+If we are making just one root directory:  
+`mount /dev/sdax /mnt`  
+  
+If we are creating a separate partition for home then we need the following command:  
+`mkdir /mnt/home`  
+`mount /dev/sdax /mnt/home`  
+
+# Installation
+Before making use of pacstrap, it is important that we rearrange the mirror list to give priority to the geographically closer servers. For this, edit the file:  
+`vim /etc/pacman.d/mirrorlist`  
+  
+## Step 1 - Installing essential packages
+We make use of the **pacstrap** script to get all the essential packages needed for the system to work. It needs to know where to install these packages, so we need to install them in the root directory. The packages that we are going to install are (This does not include all the packages available in the live USB):
+* Arch base package
+* Linux kernel (optional)
+* Firmware for common hardware (optional)
+  
+`pacman /mnt base linux linux-firmware vim`  
+  
+**Note:** More packages can be installed right now, or after chroot setup using pacman.
+
+## Step 2 - Configure system
+While partitioning the drive, we manually mounted the file system on their respective partitions but after the installation completes and the system reboots we want Arch to know these file system mounts. For that to happen, we need to write a File system table that will be used to mount the file system automatically while booting. Write the file system table file in /mnt/etc/  
+`genfstab -U /mnt >> /mnt/etc/fstab`  
+  
+Then we need to enter our new system using the arch-chroot script  
+`arch-chroot /mnt`  
+  
+Adjust the local time by creating a symbolic link to the correct timezone:  
+`ln -sf /usr/share/zoneinfo/Asia/Kolkata /etc/localtime`  
+  
+To adjust the system clock (assuming hardware clock is set to UTC) the following command generates /etc/adjtime:  
+`hwclock --systohc`  
+    
+To generate locale:  
+`vim /etc/locale.gen`  
+and uncomment 2 lines of en.US followed by  
+`locale-gen`  
+
+As I have not made any keyboard layout changes, so I don't need to make further changes for it to persist after reboot.
+
+## Step 3 - Network configuration
+Set up host name:  
+`vim /etc/hostname`  
+Add a nice hostname for the machine  
+  
+Make necessary changes to the etc/hosts to reflect these changes:  
+`vim /etc/hosts`  
+  
+**127.0.0.1	localhost**    
+**::1		localhost**  
+**127.0.1.1	<myhostname>.localdomain	<myhostname>**  
+  
+## Step 4 - Initialize file system for RAM
+This step is optional as pacstrap runs this step by default while installing the linux kernel.  
