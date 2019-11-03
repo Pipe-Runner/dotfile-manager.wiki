@@ -1,6 +1,8 @@
 # Pre-installation 
 
-After booting from the live USB, we will be presented with a virtual zsh console as the **root** user.
+After booting from the live USB, we will be presented with a virtual zsh console as the **root** user.  
+  
+**Note:** If you experience screen tearing because of Nvidia hardware, then reboot and go back to the grub screen of live USB. Select the arch linux install option and press **e**, now at the end of the string add `nomodeset`
 
 ## Step 1 - Set keyboard layout (optional)
 To list the keyboard layout (Won't need this as US layout works fine):  
@@ -13,7 +15,7 @@ To change keyboard layout:
 ## Step 2 - verify boot mode
 UEFI ( Unified Extended Firmware Interface ) is a modern replacement for BIOS. UEFI cannot be installed and will come pre-installed with the mobo (no changes can be made). UEFI provides BIOS emulation so that old OS that expects a BIOS can also boot.
 
-If UEFI mode is enabled on the mobo, then **Archiso **will boot Arch Linux accordingly via **systemd-boot**.
+If UEFI mode is enabled on the mobo, then **Archiso** will boot Arch Linux accordingly via **systemd-boot**.
 
 `ls /sys/firmware/efi/efivars`
 
@@ -62,7 +64,7 @@ If the EFI partition was created by windows, then it should not be formatted aga
 `mkfs.fat -F32 /dev/sdax`  
   
 The rest of the partitions need to be formatted to **ext4 ** file system.  
-`mkfs.fat -F32 /dev/sdax`  
+`mkfs.ext4 /dev/sdax`  
   
 For swap space:  
 `mkswap /dev/sdax`  
@@ -87,7 +89,9 @@ We make use of the **pacstrap** script to get all the essential packages needed 
 * Linux kernel (optional)
 * Firmware for common hardware (optional)
   
-`pacman -i /mnt base base-devel linux linux-firmware vim`  
+`pacstrap -i /mnt base base-devel linux linux-firmware vim`  
+  
+If screen tearing was experienced, then add `nvidia` to the list as well. 
   
 **Note:** More packages can be installed right now, or after chroot setup using pacman.
 
