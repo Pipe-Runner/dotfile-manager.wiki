@@ -47,7 +47,7 @@ The following partitions will be required:
 * /mnt (mount point) == /dev/sdx1 (partition) == Linux (/) (partition type)
 * [SWAP] == /dev/sdx2 == Linux Swap == >512MB
 ### UEFI with GPT **(recommended)**
-* /mnt/boot or /mnt/efi == /dev/sdx1 == EFI system partion == 260-512MB
+* /mnt/boot or /mnt/efi == /dev/sdx1 == EFI system partion (ESP) == 260-512MB
 * /mnt == /dev/sdx2 == Linux (/) 
 * [SWAP] == /dev/sdx2 == Linux Swap == >512MB
 
@@ -83,10 +83,11 @@ Before making use of pacstrap, it is important that we rearrange the mirror list
 ## Step 1 - Installing essential packages
 We make use of the **pacstrap** script to get all the essential packages needed for the system to work. It needs to know where to install these packages, so we need to install them in the root directory. The packages that we are going to install are (This does not include all the packages available in the live USB):
 * Arch base package
+* Development tools like make, autoconf etc.
 * Linux kernel (optional)
 * Firmware for common hardware (optional)
   
-`pacman /mnt base linux linux-firmware vim`  
+`pacman -i /mnt base base-devel linux linux-firmware vim`  
   
 **Note:** More packages can be installed right now, or after chroot setup using pacman.
 
@@ -124,3 +125,22 @@ Make necessary changes to the etc/hosts to reflect these changes:
   
 ## Step 4 - Initialize file system for RAM
 This step is optional as pacstrap runs this step by default while installing the linux kernel.  
+
+## Step 5 - Enable the network manager
+We need a network manager to connect to the network when we reboot next time and we want the system to do that automatically. We will have to install a network manager first.  
+`pacman -S networkmanager`  
+  
+Enable the deamon to start on every boot using systemd.  
+`systemctl enable NetworkManager.service`
+
+## Step 6 - Set a root password
+`passwd`  
+
+## Step 7 - Install and configure the boot manager
+`pacman -S grub efibootmgr`  
+
+**Note:** If we are dual booting with windows, windows will have created the EFI partition already. Just mount that partition on boot/efi so that we can add grub entries.  
+`mkdir /boot`  
+
+Now we can direct grub-installer to install grub on this partition and add itself as a boot manager.  
+`grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB`  
