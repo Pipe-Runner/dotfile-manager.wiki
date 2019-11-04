@@ -58,6 +58,9 @@ The following partitions will be required:
 **Note:** On a fresh install where EFI partition has not been created already, allot **500MBs** to it, and the rest to root. Add swap if needed.
   
 `cfdisk` 
+  
+**Note:** If you are using NVMe SSD drives, then you'll have to specifically mention that with cfdisk.  
+`cfdik /dev/nvmenx`
 
 ## Step 6 - Format each partition
 If the EFI partition was created by windows, then it should not be formatted again. If it was created by us, then it must be formatted to the **ExFAT **file system.    
@@ -144,7 +147,25 @@ Enable the deamon to start on every boot using systemd.
 `pacman -S grub efibootmgr`  
 
 **Note:** If we are dual booting with windows, windows will have created the EFI partition already. Just mount that partition on boot/efi so that we can add grub entries.  
-`mkdir /boot`  
+`mkdir /boot/efi`  
+`mount /dev/sdax /boot/efi`  
+  
+**Note:** Some unofficial docs will suggest mounting the ESP on /boot but this will unmount the contents that already exist in boot. These contents are necessary for grub to identify arch as an OS. So we are treating /boot/efi as the ESP and the following commands work on that assumption.
 
 Now we can direct grub-installer to install grub on this partition and add itself as a boot manager.  
-`grub-install --target=x86_64-efi --efi-directory=/boot --bootloader-id=GRUB`  
+`grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=GRUB`  
+  
+### For dual booting with windows
+Now if we are planning to dual boot with windows. Mount the C: drive of windows in /win10. This will be needed for grub to identify Window's bootmanager and list it in its menu.
+  
+`pacman -S os-prober`
+  
+`mkdir /win10`  
+`mount /dev/sdax /win10`  
+
+## Step 8 - Generate grub config file
+`grub-mkconfig -o /boot/grub/grub.cfg`  
+  
+**Note:** If everything has been done correctly, the output of the command will show that grub has detected both windows and linux.  
+  
+`reboot`
