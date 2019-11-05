@@ -10,3 +10,5 @@ These docs are extremely crucial for understanding how the whole installation pr
 8. [Under the hood of grub installation](https://wiki.archlinux.org/index.php/GRUB#UEFI_systems)
 9. [Where to mount the EFI partition?](https://wiki.archlinux.org/index.php/EFI_system_partition#Mount_the_partition)
 10. [Understanding users and groups](https://wiki.archlinux.org/index.php/users_and_groups#Example_adding_a_user)
+11. [Xinit package + startx command](https://wiki.archlinux.org/index.php/Xinit)
+12. [Starting DE/WM manually or graphically](https://wiki.archlinux.org/index.php/GNOME#Starting)
