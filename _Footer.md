@@ -1,1 +1,1 @@
-This installation will just install the basic Arch Linux with no GUI.
+This wiki contains all the steps to install a basic arch (no UI) installation. Steps to install a WM and setup appropriate drivers follow.
