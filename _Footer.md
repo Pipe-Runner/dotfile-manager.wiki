@@ -1,0 +1,1 @@
+This installation will just install the basic Arch Linux with no GUI.
