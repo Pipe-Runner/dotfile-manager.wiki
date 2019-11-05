@@ -1,6 +1,6 @@
 # Utilities 
-We need to start by downloading some basic utility programs.  
-`sudo pacman -S git` 
+We need to start by downloading some basic utility programs ( git and VS-Code ).  
+`sudo pacman -S git code`
 
 # Set up an AUR helper 
 We will use **yay**  
