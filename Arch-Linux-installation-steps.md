@@ -94,7 +94,7 @@ We make use of the **pacstrap** script to get all the essential packages needed 
   
 `pacstrap -i /mnt base base-devel linux linux-firmware vim`  
   
-If screen tearing was experienced, then add `nvidia` to the list as well. 
+If screen tearing was experienced, then add **nvidia** to the list as well. 
   
 **Note:** More packages can be installed right now, or after chroot setup using pacman.
 
@@ -167,5 +167,18 @@ Now if we are planning to dual boot with windows. Mount the C: drive of windows 
 `grub-mkconfig -o /boot/grub/grub.cfg`  
   
 **Note:** If everything has been done correctly, the output of the command will show that grub has detected both windows and linux.  
+
+# Post-installation 
+This steps includes installing the sudo application, and adding a new user.  
+`pacman -S sudo`  
+
+`visudo`  
+This will open the **/etc/sudoers** file using the vi editor. Here we are supposed to uncomment the following line to allow the **wheel** group to execute any command provided a password is given.
+`%wheel ALL=(ALL) ALL`  
+
+## Adding a new user
+`useradd -m -G wheel -s /bin/bash new_user_name`  
+This will create a new user with the name new_user_name. After this, we have to set a password for this user.  
+`passwd new_user_name`
   
 `reboot`
