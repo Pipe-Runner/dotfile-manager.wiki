@@ -181,4 +181,8 @@ This will open the **/etc/sudoers** file using the vi editor. Here we are suppos
 This will create a new user with the name new_user_name. After this, we have to set a password for this user.  
 `passwd new_user_name`
   
+
+***
+
+Finally  
 `reboot`
