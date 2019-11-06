@@ -9,3 +9,17 @@ To start window managers / desktop environments manually without a display manag
   
 Users can optionally make changes to the **~/.xinitrc** file to start WMs/DEs by default with the startx command.
 
+# i3WM
+Start by installing the i3 group:  
+`sudo pacman -S i3 i3blocks`  
+And install the i3-gaps package.
+
+## Install utilities
+`sudo pacman -S rofi thunar aria2 wget feh screenfetch compton`  
+  
+## Install a terminal emulator
+
+## Install all necessary fonts
+
+## Install audio utilities
+
