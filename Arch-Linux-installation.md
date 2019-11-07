@@ -168,7 +168,7 @@ Now if we are planning to dual boot with windows. Mount the C: drive of windows 
   
 **Note:** If everything has been done correctly, the output of the command will show that grub has detected both windows and linux.  
 
-# Post-installation 
+# Creating a new user
 This steps includes installing the sudo application, and adding a new user.  
 `pacman -S sudo`  
 
@@ -185,4 +185,5 @@ This will create a new user with the name new_user_name. After this, we have to 
 ***
 
 Finally  
+`exit`
 `reboot`
