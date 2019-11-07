@@ -11,7 +11,7 @@ Users can optionally make changes to the **~/.xinitrc** file to start WMs/DEs by
 
 # i3WM
 Start by installing the i3 group:  
-`sudo pacman -S i3 i3blocks`  
+`sudo pacman -S i3`  
 **Note:** Select i3-gaps package when asked.
 
 ## Install utilities
