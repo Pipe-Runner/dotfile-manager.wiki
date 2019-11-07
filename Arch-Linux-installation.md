@@ -84,7 +84,10 @@ If we are creating a separate partition for home then we need the following comm
 # Installation
 Before making use of pacstrap, it is important that we rearrange the mirror list to give priority to the geographically closer servers. For this, edit the file:  
 `vim /etc/pacman.d/mirrorlist`  
+
+**Note:** Use this if you are in India https://www.archlinux.org/mirrorlist/?country=IN
   
+
 ## Step 1 - Installing essential packages
 We make use of the **pacstrap** script to get all the essential packages needed for the system to work. It needs to know where to install these packages, so we need to install them in the root directory. The packages that we are going to install are (This does not include all the packages available in the live USB):
 * Arch base package
