@@ -13,7 +13,12 @@ Users can optionally make changes to the **~/.xinitrc** file to start WMs/DEs by
 Start by installing the i3 group:  
 `sudo pacman -S i3`  
   
-**Note:** i3-gaps will be installed by default.
+**Note:** i3-gaps will be installed by default.  
+  
+Now create a new file in the home directory with the name of **.xinitrc** with the following content:  
+`exec i3`  
+  
+This will start i3 by default by using the `startx` command.
 
 ## Install utilities
 `sudo pacman -S rofi thunar aria2 wget feh screenfetch compton`  
