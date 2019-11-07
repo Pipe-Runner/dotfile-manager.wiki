@@ -37,6 +37,8 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 **Note:** I would recommend using Paper icons and Numix dark-blue theme. 
   
 ## Install all necessary fonts
+Most of the basic fonts get installed while installing VS Code, Browser and other such UI based applications, but specific fonts need to be downloaded via AUR. We will use Fira-Code for our code editor with ligatures. 
+`yay -S ttf-fira-code`
 
 ## Install audio utilities
 
