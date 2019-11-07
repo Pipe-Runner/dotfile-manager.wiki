@@ -17,10 +17,10 @@ Start by installing the i3 group:
 ## Install utilities
 `sudo pacman -S rofi thunar aria2 wget feh screenfetch compton`  
   
-## Install a terminal emulator
+# Terminal emulator
 `sudo pacman -S rxvt-unicode`
 
-## Install a Web browser
+# Web browser
 `sudo pacman -S brave-bin`
 
 ## Install all necessary fonts
