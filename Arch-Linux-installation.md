@@ -185,5 +185,5 @@ This will create a new user with the name new_user_name. After this, we have to 
 ***
 
 Finally  
-`exit`
+`exit`  
 `reboot`
