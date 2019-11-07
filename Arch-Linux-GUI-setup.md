@@ -33,7 +33,8 @@ This will start i3 by default by using the `startx` command.
 This tool will allow us to change the themes and icons being used by GTK2 and GTK3 bases apps on a system wide level.  
 `sudo pacman -S community/lxappearance-gtk3`
 
-Then download the theme and icon pack as needed from AUR. It will get listed in the menu.  
+Then download the theme and icon pack as needed from AUR. It will get listed in the menu. 
+**Note:** I would recommend using Paper icons and Numix dark-blue theme. 
   
 ## Install all necessary fonts
 
