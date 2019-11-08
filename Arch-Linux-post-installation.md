@@ -14,3 +14,8 @@ To install a package using yay use:
 `yay -S <package_name>`  
   
 **Note:** Yay uses similar syntax as that of pacman.
+
+## Set up Node Version Manager
+
+## Install terminal based download managers 
+`sudo pacman -S aria2 wget`  
