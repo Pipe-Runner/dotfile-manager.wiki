@@ -20,17 +20,9 @@ Now create a new file in the home directory with the name of **.xinitrc** with t
   
 This will start i3 by default by using the `startx` command.
 
-
-***
-
-
-## Install utilities
+# Install utilities
 This includes a dmenu alternative, a file explorer, a wallpaper and screenshot tool and a window compositor.
 `sudo pacman -S rofi thunar feh screenfetch compton`  
-
-
-***
-
 
 # Fonts
 ## A GUI font-manager
@@ -49,8 +41,10 @@ To use it, we have to look for **FuraCode Nerd Font**.
 # Terminal emulator
 `sudo pacman -S termite`
 
-## Configuring the terminal emulator
-Termite makes use of the **config** file placed in **~/.config/termite/**. Copy paste the config files present in this repo to get started. We are using the FuraCode Nerd Font for this too.
+# Copy / Paste Config files for i3, rofi, termite and more
+
+
+***
 
 # Web browser
 `sudo pacman -S brave-bin`
