@@ -1,6 +1,6 @@
 With a basic installation ready, we can now finally start to install xserver and a functional UI.
 
-# XServer and Xinit installation
+# 1. XServer and Xinit installation
 `sudo pacman -S xorg`  
   
 To start window managers / desktop environments manually without a display manager, one can make use of **startx** command. To make use of it, install the following package:  
@@ -9,7 +9,7 @@ To start window managers / desktop environments manually without a display manag
   
 Users can optionally make changes to the **~/.xinitrc** file to start WMs/DEs by default with the startx command.
 
-# i3WM
+# 2. i3WM
 Start by installing the i3 group:  
 `sudo pacman -S i3`  
   
@@ -24,7 +24,7 @@ This will start i3 by default by using the `startx` command.
 This includes a dmenu alternative, a file explorer, a wallpaper and screenshot tool and a window compositor.
 `sudo pacman -S rofi thunar feh screenfetch compton`  
 
-# Fonts
+# 3. Fonts
 ## A GUI font-manager
 Having a GUI based font manager will make changing and testing new fonts a hell lot easier. We will install one from Arch   
 `yay -S font-manager`  
@@ -38,18 +38,18 @@ Most of the basic fonts get installed while installing VS Code, Browser and othe
   
 To use it, we have to look for **FuraCode Nerd Font**.
   
-# Terminal emulator
+# 4. Terminal emulator
 `sudo pacman -S termite`
 
-# Copy / Paste Config files for i3, rofi, termite and more
+# 5. Copy / Paste Config files for i3, rofi, termite and more
 
 
 ***
 
-# Web browser
+# 6. Web browser
 `sudo pacman -S brave-bin`
 
-## Install lxappearance (GTK3+)
+# 7. Install lxappearance (GTK3+)
 This tool will allow us to change the themes and icons being used by GTK2 and GTK3 bases apps on a system wide level.  
 `sudo pacman -S community/lxappearance-gtk3`
 
@@ -57,6 +57,6 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 **Note:** I would recommend using Paper icons and Numix dark-blue theme.   
 Also Qt based applications will automatically use GTK2 themes.
 
-## Install audio utilities
+## 8. Install audio utilities
 `sudo pacman -S alsa-utils`  
 This will let you use the alsamixer utility to control audio.
