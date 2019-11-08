@@ -38,10 +38,19 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 **Note:** I would recommend using Paper icons and Numix dark-blue theme.   
 Also Qt based applications will automatically use GTK2 themes.
   
-## Install all necessary fonts
-Most of the basic fonts get installed while installing VS Code, Browser and other such UI based applications, but specific fonts need to be downloaded via AUR. We will use Fira-Code for our code editor with ligatures.  
+# Fonts
+## A GUI font-manager
+Having a GUI based font manager will make changing and testing new fonts a hell lot easier. We will install one from Arch   
+`yay -S font-manager`  
   
-`yay -S ttf-fira-code`
+**Note:** While using font names, use whatever name the GUI tool shows.
+
+## Install all necessary fonts from AUR
+Most of the basic fonts get installed while installing VS Code, Browser and other such UI based applications, but specific fonts need to be downloaded via AUR. We will use Fira-Code Nerd Fonts for our code editor, i3wm and GTK applications.
+  
+`yay -S nerd-fonts-fira-code`
+  
+To use it, we have to look for **FuraCode Nerd Font**.
 
 ## Install audio utilities
 
