@@ -57,6 +57,6 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 **Note:** I would recommend using Paper icons and Numix dark-blue theme.   
 Also Qt based applications will automatically use GTK2 themes.
 
-## 8. Install audio utilities
+# 8. Install audio utilities
 `sudo pacman -S alsa-utils`  
 This will let you use the alsamixer utility to control audio.
