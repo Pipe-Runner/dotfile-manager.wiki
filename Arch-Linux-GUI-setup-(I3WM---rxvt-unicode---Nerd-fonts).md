@@ -53,4 +53,5 @@ Most of the basic fonts get installed while installing VS Code, Browser and othe
 To use it, we have to look for **FuraCode Nerd Font**.
 
 ## Install audio utilities
-
+`sudo pacman -S alsa-utils`  
+This will let you use the alsamixer utility to control audio.
