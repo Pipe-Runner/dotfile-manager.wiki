@@ -35,7 +35,8 @@ This tool will allow us to change the themes and icons being used by GTK2 and GT
 `sudo pacman -S community/lxappearance-gtk3`
 
 Then download the theme and icon pack as needed from AUR. It will get listed in the menu. 
-**Note:** I would recommend using Paper icons and Numix dark-blue theme. 
+**Note:** I would recommend using Paper icons and Numix dark-blue theme.   
+Also Qt based applications will automatically use GTK2 themes.
   
 ## Install all necessary fonts
 Most of the basic fonts get installed while installing VS Code, Browser and other such UI based applications, but specific fonts need to be downloaded via AUR. We will use Fira-Code for our code editor with ligatures.  
