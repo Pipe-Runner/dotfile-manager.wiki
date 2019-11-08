@@ -13,3 +13,4 @@ These docs are extremely crucial for understanding how the whole installation pr
 11. [Xinit package + startx command](https://wiki.archlinux.org/index.php/Xinit)
 12. [Starting DE/WM manually or graphically](https://wiki.archlinux.org/index.php/GNOME#Starting)
 13. [Theming GTK and Qt GUI bases apps](https://wiki.archlinux.org/index.php/Uniform_look_for_Qt_and_GTK_applications)
+14. [Customizing rxvt-unicode](https://www.askapache.com/linux/rxvt-xresources/)
