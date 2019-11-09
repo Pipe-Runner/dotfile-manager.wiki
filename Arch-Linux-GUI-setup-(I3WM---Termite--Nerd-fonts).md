@@ -25,7 +25,7 @@ This includes a dmenu alternative, a file explorer, a wallpaper and screenshot t
 `sudo pacman -S rofi thunar feh screenfetch compton`  
   
 Go ahead and install a tty toy too:  
-`yay -S tty-clock`
+`yay -S tty-clock figlet lolcat`
 
 # 3. Fonts
 We will make use of the patched fonts. I am a big fan of the Fira Code and we need a variant that comes patched with Nerd Fonts so that we can make use of the Glyph in i3 and the zsh shell.
@@ -66,15 +66,15 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
 ## Installing PowerLevel10k for ZSH theme
 `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $ZSH_CUSTOM/themes/powerlevel10k`
 
-# 5. Copy / Paste Config files for i3, rofi, termite and more
+# 6. Copy / Paste Config files for i3, rofi, termite and more
 
 
 ***
 
-# 6. Web browser
+# 7. Web browser
 `sudo pacman -S brave-bin`
 
-# 7. Install lxappearance (GTK3+)
+# 8. Install lxappearance (GTK3+)
 This tool will allow us to change the themes and icons being used by GTK2 and GTK3 bases apps on a system wide level.  
 `sudo pacman -S community/lxappearance-gtk3`
 
@@ -82,7 +82,7 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 **Note:** I would recommend using Paper icons and Numix dark-blue theme.   
 Also Qt based applications will automatically use GTK2 themes.
 
-# 8. Install audio utilities
+# 9. Install audio utilities
 We will install audio drivers and a GUI tool to adjust audio related properties.  
 `sudo pacman -S alsa-utils pulseaudio pavucontrol`  
 This will let you use the alsamixer TUI utility to control audio. This will also allow us to use the PulseAudio Volume Controls GUI tool.  
@@ -90,3 +90,6 @@ This will let you use the alsamixer TUI utility to control audio. This will also
 If it fails to connect to pulseaudio, use the follow and try again:  
 `pulseaudio --check`  
 `pulseaudio -D`
+
+# 10. Install video player
+`sudo pacman -S vlc`
