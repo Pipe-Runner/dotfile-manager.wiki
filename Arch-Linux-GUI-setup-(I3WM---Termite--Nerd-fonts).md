@@ -48,7 +48,8 @@ To use it, we have to look for **FuraCode Nerd Font**.
 **Note:** Now users are required to use **.zshrc** and **.zprofile**
 
 ## Install oh-my-zsh
-`yay -S oh-my-zsh-git`
+`yay -S oh-my-zsh-git`  
+**Note:** Users should make sure the $ZSH is point to the right directory in **.zshrc** for this to work correctly.
 
 # 5. Copy / Paste Config files for i3, rofi, termite and more
 
