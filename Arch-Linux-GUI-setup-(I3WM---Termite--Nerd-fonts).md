@@ -21,7 +21,7 @@ Now create a new file in the home directory with the name of **.xinitrc** with t
 This will start i3 by default by using the `startx` command.
 
 ## Install utilities
-This includes a dmenu alternative, a file explorer, a wallpaper and screenshot tool and a window compositor.
+This includes a dmenu alternative, a file explorer, a wallpaper and screenshot tool and a window compositor.  
 `sudo pacman -S rofi thunar feh screenfetch compton`  
   
 Go ahead and install a tty toy too:  
