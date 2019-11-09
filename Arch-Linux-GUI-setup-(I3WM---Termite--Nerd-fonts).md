@@ -60,6 +60,7 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
 
 ## Install oh-my-zsh
 `git clone https://github.com/robbyrussell/oh-my-zsh.git ~/.oh-my-zsh`  
+  
 **Note:** Users should make sure the $ZSH is point to the right directory in **.zshrc** for this to work correctly.
 
 ## Installing PowerLevel10k for ZSH theme
