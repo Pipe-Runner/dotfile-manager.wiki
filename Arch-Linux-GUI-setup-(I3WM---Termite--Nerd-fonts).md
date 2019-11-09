@@ -41,6 +41,15 @@ To use it, we have to look for **FuraCode Nerd Font**.
 # 4. Terminal emulator
 `sudo pacman -S termite`
 
+# 5. Install and configure ZSH
+`sudo pacman -S zsh`  
+`chsh -s /usr/bin/zsh`  
+  
+**Note:** Now users are required to use **.zshrc** and **.zprofile**
+
+## Install oh-my-zsh
+`yay -S oh-my-zsh-git`
+
 # 5. Copy / Paste Config files for i3, rofi, termite and more
 
 
