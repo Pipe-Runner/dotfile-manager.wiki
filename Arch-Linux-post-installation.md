@@ -16,6 +16,10 @@ To install a package using yay use:
 **Note:** Yay uses similar syntax as that of pacman.
 
 ## Set up Node Version Manager
+`yay -S nvm`  
+and follow the docs to activate the nvm command from terminal.  
+  
+**Note:** The package itself is installed in root directory, while the modules and nodejs are install in home.
 
 ## Install terminal based download managers 
 `sudo pacman -S aria2 wget`  
