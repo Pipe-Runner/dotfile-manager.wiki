@@ -25,7 +25,8 @@ This includes a dmenu alternative, a file explorer, a wallpaper and screenshot t
 `sudo pacman -S rofi thunar feh screenfetch compton`  
   
 Go ahead and install a tty toy too:  
-`yay -S tty-clock figlet lolcat`
+`yay -S tty-clock figlet lolcat`  
+`sudo pacman -S neofetch`
 
 # 3. Fonts
 We will make use of the patched fonts. I am a big fan of the Fira Code and we need a variant that comes patched with Nerd Fonts so that we can make use of the Glyph in i3 and the zsh shell.
