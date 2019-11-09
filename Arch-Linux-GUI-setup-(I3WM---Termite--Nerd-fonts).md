@@ -62,6 +62,9 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
 `git clone https://github.com/robbyrussell/oh-my-zsh.git ~/.oh-my-zsh`  
 **Note:** Users should make sure the $ZSH is point to the right directory in **.zshrc** for this to work correctly.
 
+## Installing PowerLevel10k for ZSH theme
+`git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $ZSH_CUSTOM/themes/powerlevel10k`
+
 # 5. Copy / Paste Config files for i3, rofi, termite and more
 
 
