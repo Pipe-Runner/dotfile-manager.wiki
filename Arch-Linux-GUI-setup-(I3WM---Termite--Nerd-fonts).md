@@ -41,12 +41,12 @@ To use it, we have to look for **FuraCode Nerd Font**.
 # 4. Terminal emulator
 `sudo pacman -S termite`   
   
-Add this **~/.config/gtk3.0/gtk.css** with the following content to adjust padding in termite:  
-`
+Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padding in termite:  
+```
 VteTerminal, vte-terminal {
   padding: 16px;
 }
-`
+```
 
 # 5. Install and configure ZSH
 `sudo pacman -S zsh`  
