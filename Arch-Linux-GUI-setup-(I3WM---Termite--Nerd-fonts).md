@@ -57,7 +57,7 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
 **Note:** Now users are required to use **.zshrc** and **.zprofile**
 
 ## Install oh-my-zsh
-`yay -S oh-my-zsh-git`  
+`git clone https://github.com/robbyrussell/oh-my-zsh.git ~/.oh-my-zsh`  
 **Note:** Users should make sure the $ZSH is point to the right directory in **.zshrc** for this to work correctly.
 
 # 5. Copy / Paste Config files for i3, rofi, termite and more
