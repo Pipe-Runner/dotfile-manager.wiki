@@ -83,7 +83,7 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 Also Qt based applications will automatically use GTK2 themes.
 
 # 8. Install audio utilities
-We will install audio drivers and a GUI tool to adjust audio related properties.
+We will install audio drivers and a GUI tool to adjust audio related properties.  
 `sudo pacman -S alsa-utils pulseaudio pavucontrol`  
 This will let you use the alsamixer TUI utility to control audio. This will also allow us to use the PulseAudio Volume Controls GUI tool.  
   
