@@ -21,6 +21,9 @@ Now create a new file in the home directory with the name of **.xinitrc** with t
 This will start i3 by default by using the `startx` command.
 
 ## Install Polybar
+`yay -S polybar`  
+  
+**Note** Don't forget to make install.sh in polybar config folder executable.
 
 ## Install utilities
 This includes a dmenu alternative, a file explorer, a wallpaper and screenshot tool and a window compositor.  
