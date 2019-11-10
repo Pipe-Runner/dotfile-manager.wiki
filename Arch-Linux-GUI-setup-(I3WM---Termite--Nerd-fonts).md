@@ -74,7 +74,9 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
 `ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"`  
   
 and then add the following to **.zshrc**
-`ZSH_THEME="spaceship"`
+`ZSH_THEME="spaceship"`  
+  
+Use https://denysdovhan.com/spaceship-prompt/ for reference.
 
 ## Installing PowerLevel10k for ZSH theme (optional)
 `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $ZSH_CUSTOM/themes/powerlevel10k`
