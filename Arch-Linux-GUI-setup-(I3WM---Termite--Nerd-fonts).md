@@ -69,7 +69,14 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
   
 **Note:** Users should make sure the $ZSH is point to the right directory in **.zshrc** for this to work correctly.
 
-## Installing PowerLevel10k for ZSH theme
+## Install Space-ship prompt Theme for ZSH
+` https://github.com/denysdovhan/spaceship-prompt.git "$ZSH_CUSTOM/themes/spaceship-prompt"`  
+`ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"`  
+  
+and then add the following to **.zshrc**
+`ZSH_THEME="spaceship"`
+
+## Installing PowerLevel10k for ZSH theme (optional)
 `git clone --depth=1 https://github.com/romkatv/powerlevel10k.git $ZSH_CUSTOM/themes/powerlevel10k`
 
 # 6. Copy / Paste Config files for i3, rofi, termite and more
