@@ -73,7 +73,7 @@ Add this **~/.config/gtk-3.0/gtk.css** with the following content to adjust padd
 ` https://github.com/denysdovhan/spaceship-prompt.git "$ZSH_CUSTOM/themes/spaceship-prompt"`  
 `ln -s "$ZSH_CUSTOM/themes/spaceship-prompt/spaceship.zsh-theme" "$ZSH_CUSTOM/themes/spaceship.zsh-theme"`  
   
-and then add the following to **.zshrc**
+and then add the following to **.zshrc**  
 `ZSH_THEME="spaceship"`  
   
 Use https://denysdovhan.com/spaceship-prompt/ for reference.
