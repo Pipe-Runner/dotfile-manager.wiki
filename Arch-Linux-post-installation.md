@@ -23,3 +23,9 @@ and follow the docs to activate the nvm command from terminal.
 
 ## Install terminal based download managers 
 `sudo pacman -S aria2 wget`  
+
+## Set up user default folders 
+`sudo pacman -S xdg-user-dirs`  
+  
+and then run  
+`xdg-user-dirs-update`
