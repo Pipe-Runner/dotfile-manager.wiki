@@ -30,6 +30,7 @@ Using LAN will not require configuration to establish connection. To check, just
 
 ## Step 4 - update system clock
 `timedatectl set-ntp true`  
+`timedatectl set-local-rtc 0`  
 This will make sure system clock is in sync.
 
 To check status use:  
