@@ -21,6 +21,9 @@ and follow the docs to activate the nvm command from terminal.
   
 **Note:** The package itself is installed in root directory, while the modules and nodejs are install in home.
 
+## Install python package manager
+`sudo pacman -S python2-pip python-pip`
+
 ## Install GDB debugger for C++
 `sudo pacman -S gdb`  
 This will be used by VS Code while debugging C++ code
