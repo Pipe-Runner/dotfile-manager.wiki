@@ -101,6 +101,7 @@ If it fails to connect to pulseaudio, use the follow and try again:
 `pulseaudio -D`
 
 # 10. Install i3 lock
+`sudo pacman -S fortune-mod`  
 `git clone https://github.com/AakashMallik/fortune-i3lock.git`
 
 ***
