@@ -100,10 +100,11 @@ If it fails to connect to pulseaudio, use the follow and try again:
 `pulseaudio --check`  
 `pulseaudio -D`
 
-# 9. Install video player
-`sudo pacman -S vlc`
 
 ***
+
+# 9. Install video player
+`sudo pacman -S vlc`
 
 # 10. Web browser and Discord
 `sudo pacman -S brave-bin`  
