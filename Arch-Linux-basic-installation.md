@@ -31,7 +31,7 @@ Using LAN will not require configuration to establish connection. To check, just
 ## Step 4 - update system clock
 `timedatectl set-ntp true`  
 `timedatectl set-local-rtc 0`  
-This will make sure system clock is in sync.
+This will make sure system clock is in sync. We also want the hardware clock to be synced to UTC while the system clock to set time based on the time-zone we set. So local-rtc has been set to 0.
 
 To check status use:  
 `timedatectl status`
