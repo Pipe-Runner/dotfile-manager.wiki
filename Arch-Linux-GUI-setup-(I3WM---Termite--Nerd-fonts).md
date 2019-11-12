@@ -83,14 +83,7 @@ Use https://denysdovhan.com/spaceship-prompt/ for reference.
 
 # 6. Copy / Paste Config files for i3, rofi, termite and more
 
-
-***
-
-# 7. Web browser and Discord
-`sudo pacman -S brave-bin`  
-`sudo pacman -S discord`
-
-# 8. Install lxappearance (GTK3+)
+# 7. Install lxappearance (GTK3+)
 This tool will allow us to change the themes and icons being used by GTK2 and GTK3 bases apps on a system wide level.  
 `sudo pacman -S community/lxappearance-gtk3`
 
@@ -98,7 +91,7 @@ Then download the theme and icon pack as needed from AUR. It will get listed in 
 **Note:** I would recommend using Paper icons and Numix dark-blue theme.   
 Also Qt based applications will automatically use GTK2 themes.
 
-# 9. Install audio utilities
+# 8. Install audio utilities
 We will install audio drivers and a GUI tool to adjust audio related properties.  
 `sudo pacman -S alsa-utils pulseaudio pavucontrol`  
 This will let you use the alsamixer TUI utility to control audio. This will also allow us to use the PulseAudio Volume Controls GUI tool.  
@@ -107,5 +100,17 @@ If it fails to connect to pulseaudio, use the follow and try again:
 `pulseaudio --check`  
 `pulseaudio -D`
 
-# 10. Install video player
+# 9. Install video player
 `sudo pacman -S vlc`
+
+***
+
+# 10. Web browser and Discord
+`sudo pacman -S brave-bin`  
+`sudo pacman -S discord`
+
+# 11. Install OBS, Kdenlive and GIMP
+`sudo pacman -S obs-studio`  
+`sudo pacman -S kdenlive`
+`sudo pacman -S gimp`
+
