@@ -100,17 +100,19 @@ If it fails to connect to pulseaudio, use the follow and try again:
 `pulseaudio --check`  
 `pulseaudio -D`
 
+# 10. Install i3 lock
+`git clone https://github.com/AakashMallik/fortune-i3lock.git`
 
 ***
 
-# 9. Install video player
+# 11. Install video player
 `sudo pacman -S vlc`
 
-# 10. Web browser and Discord
+# 12. Web browser and Discord
 `sudo pacman -S brave-bin`  
 `sudo pacman -S discord`
 
-# 11. Install OBS, Kdenlive and GIMP
+# 13. Install OBS, Kdenlive and GIMP
 `sudo pacman -S obs-studio`  
 `sudo pacman -S kdenlive`  
 `sudo pacman -S gimp`
