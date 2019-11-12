@@ -112,6 +112,6 @@ If it fails to connect to pulseaudio, use the follow and try again:
 
 # 11. Install OBS, Kdenlive and GIMP
 `sudo pacman -S obs-studio`  
-`sudo pacman -S kdenlive`
+`sudo pacman -S kdenlive`  
 `sudo pacman -S gimp`
 
