@@ -86,8 +86,9 @@ Use https://denysdovhan.com/spaceship-prompt/ for reference.
 
 ***
 
-# 7. Web browser
-`sudo pacman -S brave-bin`
+# 7. Web browser and Discord
+`sudo pacman -S brave-bin`  
+`sudo pacman -S discord`
 
 # 8. Install lxappearance (GTK3+)
 This tool will allow us to change the themes and icons being used by GTK2 and GTK3 bases apps on a system wide level.  
