@@ -27,7 +27,7 @@ This will start i3 by default by using the `startx` command.
 
 ## Install utilities
 This includes a dmenu alternative, a file explorer, a wallpaper and screenshot tool and a window compositor.  
-`sudo pacman -S rofi thunar feh screenfetch compton`  
+`sudo pacman -S rofi thunar gvfs-mtp feh screenfetch compton`  
   
 Go ahead and install a tty toy too:  
 `yay -S tty-clock figlet lolcat`  
