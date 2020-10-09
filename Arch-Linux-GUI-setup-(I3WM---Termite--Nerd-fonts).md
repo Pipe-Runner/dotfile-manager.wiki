@@ -36,6 +36,7 @@ Go ahead and install a tty toy too:
 
 # 3. Fonts
 We will make use of the patched fonts. I am a big fan of the Fira Code and we need a variant that comes patched with Nerd Fonts so that we can make use of the Glyph in i3 and the zsh shell.
+https://github.com/ryanoasis/nerd-fonts/pull/356
 
 ## A GUI font-manager
 Having a GUI based font manager will make changing and testing new fonts a hell lot easier. We will install one from Arch   
