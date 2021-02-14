@@ -1,3 +1,4 @@
-[1. Wallpapers](http://simpledesktops.com/)  
-[2. Wallpapers](https://wallpaperaccess.com/minimalistic)  
-[3. Wallpapers](https://www.uhdpaper.com/)  
+[1. Simple Desktops](http://simpledesktops.com/)  
+[2. Minimalistic](https://wallpaperaccess.com/minimalistic)  
+[3. UHD Paper](https://www.uhdpaper.com/)  
+[4. Wall Haven](https://wallhaven.cc/toplist?page=8)
