@@ -1,1 +1,2 @@
-- [Tab vs Window vs Buffer](https://blog.sanctum.geek.nz/buffers-windows-tabs/#:~:text=A%20window%20in%20Vim%20is%20a%20viewport%20onto%20a%20single%20buffer.&text=A%20buffer%20can%20be%20viewed,open%2C%20both%20horizontally%20and%20vertically.)
+- [Tab vs Window vs Buffer | Part 1](https://blog.sanctum.geek.nz/buffers-windows-tabs/#:~:text=A%20window%20in%20Vim%20is%20a%20viewport%20onto%20a%20single%20buffer.&text=A%20buffer%20can%20be%20viewed,open%2C%20both%20horizontally%20and%20vertically.)
+- [Tab vs Window vs Buffer | Part 2](https://medium.com/@Sohjiro/buffers-and-windows-in-vim-c7fecfbc473c)
