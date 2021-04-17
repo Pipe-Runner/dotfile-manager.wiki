@@ -1,1 +1,2 @@
 - https://itsfoss.com/flameshot/ (Screenshot)
+- https://askubuntu.com/questions/1036473/how-to-change-screenshot-application-to-flameshot-on-ubuntu-18-04 (Binding Flameshot to prtscreen)
